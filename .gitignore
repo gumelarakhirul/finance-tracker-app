@@ -46,3 +46,13 @@ app-example
 .env
 .env.*
 !.env.example
+
+# Local configuration and generated files
+Thumbs.db
+!.env.sample
+!.env.template
+*.local.env
+*.pfx
+npm-debug.log*
+coverage/
+.next/
